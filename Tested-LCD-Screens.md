@@ -26,7 +26,7 @@ https://www.aliexpress.com/item/4000747984746.html
 # Test results. 
 Match the screen #s
 
-|Tested | Dimm | Bightness|
+|Tested | Dimm | Brightness|
 --- | --- | ---
 |1|X|X|
 |2|X|X|
