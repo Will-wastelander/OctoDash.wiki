@@ -13,17 +13,18 @@ echo 128 | sudo tee /sys/devices/platform/rpi_backlight/backlight/rpi_backlight/
 echo 255 | sudo tee /sys/devices/platform/rpi_backlight/backlight/rpi_backlight/brightness
 
 # DSI Screens
-TFT LCD Display Capacitive Touch Screen<br> 
+1. TFT LCD Display Capacitive Touch Screen<br> 
 https://www.aliexpress.com/item/4000330472438.html
 
-|Header1 |Header2  | Header3|
---- | --- | ---
-|data1|data2|data3|
-|data11|data12|data13|
-
-OSOYOO DSI 7" Screen<br> 
+2. OSOYOO DSI 7" Screen<br> 
 https://www.amazon.com/gp/product/B07Z685PM6/ 
 
 # HDMI Screens
-UPERFECT Touchscreen 7-Inch 1024X600 With Dual Speakers Capacitive IPS<br>
+3. UPERFECT Touchscreen 7-Inch 1024X600 With Dual Speakers Capacitive IPS<br>
 https://www.aliexpress.com/item/4000747984746.html
+
+|Tested | Dimm | Bightness|
+--- | --- | ---
+|1|X|X|
+|2|X|X|
+|3|X|X|
