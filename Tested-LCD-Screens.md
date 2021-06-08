@@ -13,14 +13,17 @@ echo 128 | sudo tee /sys/devices/platform/rpi_backlight/backlight/rpi_backlight/
 echo 255 | sudo tee /sys/devices/platform/rpi_backlight/backlight/rpi_backlight/brightness
 
 # DSI Screens
-1. TFT LCD Display Capacitive Touch Screen<br> 
+1. Official Raspberry Pi 7" Touch Screen Display<br>
+https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I
+
+2. TFT LCD Display Capacitive Touch Screen<br> 
 https://www.aliexpress.com/item/4000330472438.html
 
-2. OSOYOO DSI 7" Screen<br> 
+3. OSOYOO DSI 7" Screen<br> 
 https://www.amazon.com/gp/product/B07Z685PM6/ 
 
 # HDMI Screens
-3. UPERFECT Touchscreen 7-Inch 1024X600 With Dual Speakers Capacitive IPS<br>
+4. UPERFECT Touchscreen 7-Inch 1024X600 With Dual Speakers Capacitive IPS<br>
 https://www.aliexpress.com/item/4000747984746.html
 
 # Test results. 
@@ -31,3 +34,4 @@ Match the screen #s
 |1|X|X|
 |2|X|X|
 |3|X|X|
+|4|X|X|
