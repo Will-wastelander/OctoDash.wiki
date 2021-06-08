@@ -16,6 +16,11 @@ echo 255 | sudo tee /sys/devices/platform/rpi_backlight/backlight/rpi_backlight/
 TFT LCD Display Capacitive Touch Screen<br> 
 https://www.aliexpress.com/item/4000330472438.html
 
+|Header1 |Header2  | Header3|
+--- | --- | ---
+|data1|data2|data3|
+|data11|data12|data13|
+
 OSOYOO DSI 7" Screen<br> 
 https://www.amazon.com/gp/product/B07Z685PM6/ 
 
