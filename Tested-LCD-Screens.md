@@ -34,4 +34,4 @@ Match the screen #s
 |1|X|X|X|
 |2|X|X|X|
 |3|X|X|X|
-|4|?|?|X|
+|4|X|NA|X|
