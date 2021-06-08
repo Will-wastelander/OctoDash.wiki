@@ -1,7 +1,7 @@
 # Commands tested
 
 ## Testing dimming
-DISPLAY=:0 xset dpms force standby
+DISPLAY=:0 xset dpms force standby<br>
 DISPLAY=:0 xset dpms force on
 
 ## Testing brightness control
