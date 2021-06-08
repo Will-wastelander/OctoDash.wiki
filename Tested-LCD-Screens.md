@@ -23,6 +23,9 @@ https://www.amazon.com/gp/product/B07Z685PM6/
 3. UPERFECT Touchscreen 7-Inch 1024X600 With Dual Speakers Capacitive IPS<br>
 https://www.aliexpress.com/item/4000747984746.html
 
+# Test results. 
+Match the screen #s
+
 |Tested | Dimm | Bightness|
 --- | --- | ---
 |1|X|X|
