@@ -30,7 +30,7 @@ https://www.aliexpress.com/item/4000747984746.html
 Match the screen #s
 
 |Tested | Dimm | Brightness| OctoDash
---- | --- | --- | ---
+:---: | :---: | :---: | :---:
 |1|X|X|X|
 |2|X|X|X|
 |3|X|X|X|
